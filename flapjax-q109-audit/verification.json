@@ -1,0 +1,165 @@
+{
+  "used_classification": {
+    "0xdd78363159fa22b2e014f03fb370e9e0c2b60695ad78145bc26f82c6b66d1871": {
+      "class": "genuine 2026-11-27 COT treasury payout (block 136086033, 2026-11-27 13:24:13 COT)",
+      "subs": [
+        "SUB-SGTG2F4C",
+        "SUB-NFANB22D",
+        "SUB-GGEE0FXT",
+        "SUB-F0QJY752"
+      ],
+      "block": 136086033
+    },
+    "0x87cbebacf5d05469da6e7233f3c82c6e6d3a6f25d12274911973a6f5011c8813": {
+      "class": "genuine 2026-11-27 COT treasury payout (block 136053895, 2026-11-27 09:23:04 COT)",
+      "subs": [
+        "SUB-W3R699H7",
+        "SUB-HJ0V07KR"
+      ],
+      "block": 136053895
+    },
+    "0x72aebb0cf5527b02b0fef2b2db164e9b3c751ea3f2ba677e916328fa11c17ba0": {
+      "class": "genuine 2026-11-27 COT treasury payout (block 136053835, 2026-11-27 09:22:37 COT)",
+      "subs": [
+        "SUB-Y45FKEH9",
+        "SUB-Q429GBAP",
+        "SUB-NQ28G96B",
+        "SUB-9204BMDT"
+      ],
+      "block": 136053835
+    },
+    "0xb95a48cb457c3021f8806c62d6dd6196fef8b45941cb8dfb7996e3579e08234e": {
+      "class": "genuine 2026-11-27 COT treasury payout (block 136013142, 2026-11-27 04:17:18 COT)",
+      "subs": [
+        "SUB-ZVJ0XY6D",
+        "SUB-3AQEAXAX"
+      ],
+      "block": 136013142
+    },
+    "0x6e8867341feb6ebec4323924dc86d547a36010488eecd2279fd283a88146a003": {
+      "class": "genuine 2026-11-27 COT treasury payout (block 136085974, 2026-11-27 13:23:46 COT)",
+      "subs": [
+        "SUB-64GMSP6K",
+        "SUB-GDX583S7"
+      ],
+      "block": 136085974
+    }
+  },
+  "uncovered_tx": "0x6e8867341feb6ebec4323924dc86d547a36010488eecd2279fd283a88146a003",
+  "uncovered_basis": "named-but-unaccepted",
+  "owl_coverage": {
+    "covered_to": 136002594,
+    "contiguous_prefix_to": 136002594,
+    "gaps": [],
+    "chunks_done": 950,
+    "chunks_total": 7678
+  },
+  "owl_equal_to_48": null,
+  "owl_targeted": {
+    "136013125-136013149": {
+      "status": "ok",
+      "owl_logs": 1,
+      "want": [
+        [
+          "0xb95a48cb457c3021f8806c62d6dd6196fef8b45941cb8dfb7996e3579e08234e",
+          291
+        ]
+      ],
+      "got": [
+        [
+          "0xb95a48cb457c3021f8806c62d6dd6196fef8b45941cb8dfb7996e3579e08234e",
+          291
+        ]
+      ],
+      "match": true
+    },
+    "136053825-136053849": {
+      "status": "ok",
+      "owl_logs": 1,
+      "want": [
+        [
+          "0x72aebb0cf5527b02b0fef2b2db164e9b3c751ea3f2ba677e916328fa11c17ba0",
+          451
+        ]
+      ],
+      "got": [
+        [
+          "0x72aebb0cf5527b02b0fef2b2db164e9b3c751ea3f2ba677e916328fa11c17ba0",
+          451
+        ]
+      ],
+      "match": true
+    },
+    "136053875-136053899": {
+      "status": "ok",
+      "owl_logs": 1,
+      "want": [
+        [
+          "0x87cbebacf5d05469da6e7233f3c82c6e6d3a6f25d12274911973a6f5011c8813",
+          301
+        ]
+      ],
+      "got": [
+        [
+          "0x87cbebacf5d05469da6e7233f3c82c6e6d3a6f25d12274911973a6f5011c8813",
+          301
+        ]
+      ],
+      "match": true
+    },
+    "136085950-136085974": {
+      "status": "ok",
+      "owl_logs": 1,
+      "want": [
+        [
+          "0x6e8867341feb6ebec4323924dc86d547a36010488eecd2279fd283a88146a003",
+          143
+        ]
+      ],
+      "got": [
+        [
+          "0x6e8867341feb6ebec4323924dc86d547a36010488eecd2279fd283a88146a003",
+          143
+        ]
+      ],
+      "match": true
+    },
+    "136086025-136086049": {
+      "status": "ok",
+      "owl_logs": 1,
+      "want": [
+        [
+          "0xdd78363159fa22b2e014f03fb370e9e0c2b60695ad78145bc26f82c6b66d1871",
+          329
+        ]
+      ],
+      "got": [
+        [
+          "0xdd78363159fa22b2e014f03fb370e9e0c2b60695ad78145bc26f82c6b66d1871",
+          329
+        ]
+      ],
+      "match": true
+    }
+  },
+  "inflow_jump_check": {
+    "jump_inflows": 0,
+    "getlogs_inflows": 0,
+    "equal": true,
+    "jump_blocks": [],
+    "jump_recon_diff": 0
+  },
+  "boundaries": {
+    "135978844": "2026-11-27T04:59:59Z",
+    "135978845": "2026-11-27T05:00:00Z",
+    "136170770": "2026-11-28T04:59:59Z",
+    "136170771": "2026-11-28T05:00:00Z"
+  },
+  "wallet_state": {
+    "code": "0x",
+    "bnb_balance_wei": "0",
+    "nonce": 0,
+    "flapjax_raw": "0",
+    "latest_block": 136986765
+  }
+}

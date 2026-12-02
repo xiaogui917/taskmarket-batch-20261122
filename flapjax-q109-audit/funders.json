@@ -1,0 +1,84 @@
+{
+  "as_of_block": 136979615,
+  "treasury": {
+    "address": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f",
+    "as_of_block": 136979615,
+    "balance_wei_latest": "156786450670682613",
+    "nonce_latest": 1208,
+    "code_latest": "0x",
+    "first_active_block": 123473817,
+    "state_at_bstar_minus_1": [
+      false,
+      0,
+      0
+    ],
+    "state_at_bstar": [
+      true,
+      126380710000000000,
+      0
+    ],
+    "funding": {
+      "block": 123473817,
+      "timestamp_utc": "2026-09-23T01:03:46Z",
+      "timestamp_cot": "2026-09-22 20:03:46 COT",
+      "miner": "0x4e5acf9684652bea56f2f01b7101a225ee33d23f",
+      "tx_count": 54,
+      "method": "normal_tx",
+      "funder": "0x5ba434b40be6cfc7033bf8d4545320fa609a4268",
+      "funder_tx": "0xe0f7aeeedd38558ba63a596b8eb6b73e53af63d6282fc3e370160f3b2109bfd0",
+      "value_wei": "126380710000000000",
+      "receipt_status": "0x1"
+    },
+    "funded": true,
+    "reverified_state_at_funding_minus_1": [
+      false,
+      0,
+      0
+    ],
+    "reverified_state_at_funding": [
+      true,
+      126380710000000000,
+      0
+    ],
+    "cache_source": "sibling audit funders.json, re-verified at funding block boundaries and latest state"
+  },
+  "recipients": {
+    "0x2f1797b495e4032fc9c9a5c75966ecb1bfa71d2d": {
+      "address": "0x2f1797b495e4032fc9c9a5c75966ecb1bfa71d2d",
+      "as_of_block": 136979615,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x8798a99798ac6ae417f8113bc7746b6fc560a873": {
+      "address": "0x8798a99798ac6ae417f8113bc7746b6fc560a873",
+      "as_of_block": 136979615,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174": {
+      "address": "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174",
+      "as_of_block": 136979615,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    }
+  },
+  "groups_by_funder": {},
+  "token_only": [
+    "0x2f1797b495e4032fc9c9a5c75966ecb1bfa71d2d",
+    "0x8798a99798ac6ae417f8113bc7746b6fc560a873",
+    "0xde9a141213462e9bc7bfc9d4d77e9c48b25ca174"
+  ],
+  "distinct_operators_implied": 3
+}
