@@ -1,0 +1,1366 @@
+{
+  "as_of_block": 136930778,
+  "treasury": {
+    "address": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f",
+    "as_of_block": 136930778,
+    "balance_wei_latest": "156788281070682613",
+    "nonce_latest": 1207,
+    "code_latest": "0x",
+    "first_active_block": 123473817,
+    "state_at_bstar_minus_1": [
+      false,
+      0,
+      0
+    ],
+    "state_at_bstar": [
+      true,
+      126380710000000000,
+      0
+    ],
+    "funding": {
+      "block": 123473817,
+      "timestamp_utc": "2026-09-23T01:03:46Z",
+      "timestamp_cot": "2026-09-22 20:03:46 COT",
+      "miner": "0x4e5acf9684652bea56f2f01b7101a225ee33d23f",
+      "tx_count": 54,
+      "method": "normal_tx",
+      "funder": "0x5ba434b40be6cfc7033bf8d4545320fa609a4268",
+      "funder_tx": "0xe0f7aeeedd38558ba63a596b8eb6b73e53af63d6282fc3e370160f3b2109bfd0",
+      "value_wei": "126380710000000000",
+      "receipt_status": "0x1"
+    },
+    "funded": true
+  },
+  "recipients": {
+    "0x0098e0a060eb73c11d981de17c97dc5b1f07d735": {
+      "address": "0x0098e0a060eb73c11d981de17c97dc5b1f07d735",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x078293f144c61d1e02b49d4cd3f33c283eb7dc73": {
+      "address": "0x078293f144c61d1e02b49d4cd3f33c283eb7dc73",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x0a66a9def221efc698b6bbeca82cae6729a8aba8": {
+      "address": "0x0a66a9def221efc698b6bbeca82cae6729a8aba8",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x12735653b27f08563ac8866d043d23433a93f5d0": {
+      "address": "0x12735653b27f08563ac8866d043d23433a93f5d0",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x12f40442b20ad476992ea871e556cb9dce032937": {
+      "address": "0x12f40442b20ad476992ea871e556cb9dce032937",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x1becfb9e7cfc39667f8608909f3013c4bdbbfc92": {
+      "address": "0x1becfb9e7cfc39667f8608909f3013c4bdbbfc92",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x1d4c28113002718859d9e808d81ccd3b7763e9b8": {
+      "address": "0x1d4c28113002718859d9e808d81ccd3b7763e9b8",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x1ecf3736eb1a7a2f71980cc520da592bf0124a16": {
+      "address": "0x1ecf3736eb1a7a2f71980cc520da592bf0124a16",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x24a29c98a5a18058b8989cea7f942c586dceeea6": {
+      "address": "0x24a29c98a5a18058b8989cea7f942c586dceeea6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x26d6bd4cd5c7a6e34f0c4b186a3dae6690f567aa": {
+      "address": "0x26d6bd4cd5c7a6e34f0c4b186a3dae6690f567aa",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x2d92a52e1a4f2427c305acec194580074f5c76cc": {
+      "address": "0x2d92a52e1a4f2427c305acec194580074f5c76cc",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x2f2e1f54109b2525137eeda4a892600ee956d42a": {
+      "address": "0x2f2e1f54109b2525137eeda4a892600ee956d42a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x32cf8fffd9ada47abd09a7b2269dd4835ee994f7": {
+      "address": "0x32cf8fffd9ada47abd09a7b2269dd4835ee994f7",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3524b19f3728e9106dc44941c4d2fad7cd90bd01": {
+      "address": "0x3524b19f3728e9106dc44941c4d2fad7cd90bd01",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3806cd592a508d1992ed007c2f53de251c2e7452": {
+      "address": "0x3806cd592a508d1992ed007c2f53de251c2e7452",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3b42e719019a6feeac633956e074de62dd56abab": {
+      "address": "0x3b42e719019a6feeac633956e074de62dd56abab",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3b700d385f501c9e4c66927016a0f7684fce7c61": {
+      "address": "0x3b700d385f501c9e4c66927016a0f7684fce7c61",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3d32270e076c998c1bd4c57b5c4798c5c270b22e": {
+      "address": "0x3d32270e076c998c1bd4c57b5c4798c5c270b22e",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3d650013f46dd2d96b5afefe4acab7a7f2727561": {
+      "address": "0x3d650013f46dd2d96b5afefe4acab7a7f2727561",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x3d98800c64c345950e1eaaa076d88c12d1bf5f37": {
+      "address": "0x3d98800c64c345950e1eaaa076d88c12d1bf5f37",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x405f0dbd296b580dd2798bd3597da61407bbda36": {
+      "address": "0x405f0dbd296b580dd2798bd3597da61407bbda36",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x4a6419ee9666acaa6755fc0aebb27f48743c1e1e": {
+      "address": "0x4a6419ee9666acaa6755fc0aebb27f48743c1e1e",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x5033036702cceee23b79022e938a41e0452f908a": {
+      "address": "0x5033036702cceee23b79022e938a41e0452f908a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x5047384cdb02d1117abece1f7a01d2b0e39c793f": {
+      "address": "0x5047384cdb02d1117abece1f7a01d2b0e39c793f",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x522d50cfba3171bbd9207f1a86e4b29e43edc03b": {
+      "address": "0x522d50cfba3171bbd9207f1a86e4b29e43edc03b",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x5b4ca59741de12dc212982b342392a063492a021": {
+      "address": "0x5b4ca59741de12dc212982b342392a063492a021",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x5c7a79549e4413a52b1787b5c7e10368720d2358": {
+      "address": "0x5c7a79549e4413a52b1787b5c7e10368720d2358",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x5cbffa2c42b027fc455e4ee5bc79a37910471404": {
+      "address": "0x5cbffa2c42b027fc455e4ee5bc79a37910471404",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x613c7375b11026626e5748d506b87c812adc1f22": {
+      "address": "0x613c7375b11026626e5748d506b87c812adc1f22",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x6194e3ee19af3d68d08061f91d37e0fa00c49642": {
+      "address": "0x6194e3ee19af3d68d08061f91d37e0fa00c49642",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x6523acd890ec5853db6d9eb731d7892666dbd27e": {
+      "address": "0x6523acd890ec5853db6d9eb731d7892666dbd27e",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x655681f415a52afab52e07904015ffc228565207": {
+      "address": "0x655681f415a52afab52e07904015ffc228565207",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "150844978070461",
+      "nonce_latest": 3,
+      "code_latest": "0x",
+      "first_active_block": 131033707,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        160693692144447,
+        0
+      ],
+      "funding": {
+        "block": 131033707,
+        "timestamp_utc": "2026-11-01T10:33:39Z",
+        "timestamp_cot": "2026-11-01 05:33:39 COT",
+        "miner": "0x7e1fdf03eb3ac35bf0256694d7fbe6b6d7b3e0c8",
+        "tx_count": 87,
+        "method": "normal_tx",
+        "funder": "0x56c262027e0de4aea31d2489529cb25d23e58a8b",
+        "funder_tx": "0x7dec34bff97a51f4cc432aedb08c6229d9953ffcee832b8f3bd20b67677dfb87",
+        "value_wei": "160693692144447",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0x6c1a1dcf255333e98d0a0ea55adac1b6caf0a72a": {
+      "address": "0x6c1a1dcf255333e98d0a0ea55adac1b6caf0a72a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "500000000000000",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "first_active_block": 128436747,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        500000000000000,
+        0
+      ],
+      "funding": {
+        "block": 128436747,
+        "timestamp_utc": "2026-10-18T21:46:53Z",
+        "timestamp_cot": "2026-10-18 16:46:53 COT",
+        "miner": "0x73a26778ef9509a6e94b55310ee7233795a9eb25",
+        "tx_count": 56,
+        "method": "normal_tx",
+        "funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+        "funder_tx": "0xb6d34c24425cc47b1916b023798264b4bfd8f4e646bd09c6408e418effd591ef",
+        "value_wei": "500000000000000",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0x6d08014ea1ce23003851eb91d8841b66629fdb1d": {
+      "address": "0x6d08014ea1ce23003851eb91d8841b66629fdb1d",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x702c71dcf35aebf2b4f6256a7a5e3e4e222a9e4a": {
+      "address": "0x702c71dcf35aebf2b4f6256a7a5e3e4e222a9e4a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x71286ec8ecb2c08ba5fc1120b27e97b517bdb058": {
+      "address": "0x71286ec8ecb2c08ba5fc1120b27e97b517bdb058",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x7373e88368378052eb5a449d2ebc95ad7e5f2bef": {
+      "address": "0x7373e88368378052eb5a449d2ebc95ad7e5f2bef",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x7547c70a3670112b4d298c6810639ccef4f7d22c": {
+      "address": "0x7547c70a3670112b4d298c6810639ccef4f7d22c",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x759a0efcf6effac36e8df158d7466b1421e838b6": {
+      "address": "0x759a0efcf6effac36e8df158d7466b1421e838b6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x78b732d473a723db37f4c72713d5b98a345e77c1": {
+      "address": "0x78b732d473a723db37f4c72713d5b98a345e77c1",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x7c7da4ec9bab1fcee5006f92d39d72b1c0ac93db": {
+      "address": "0x7c7da4ec9bab1fcee5006f92d39d72b1c0ac93db",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x8532ff85f7d16a869945d8abb52893d73d2118ef": {
+      "address": "0x8532ff85f7d16a869945d8abb52893d73d2118ef",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x8785fa9111aa458117f766831fae5bdcaa6ae427": {
+      "address": "0x8785fa9111aa458117f766831fae5bdcaa6ae427",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x89cd8c588b7f899f0d42cbb2e4d4d0480fb2526b": {
+      "address": "0x89cd8c588b7f899f0d42cbb2e4d4d0480fb2526b",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x8b8543a9566b7c75e5484ce4385d76879eda2068": {
+      "address": "0x8b8543a9566b7c75e5484ce4385d76879eda2068",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x8cc9bd34b5ee8e828c54b84d0520cdcf4fa9c078": {
+      "address": "0x8cc9bd34b5ee8e828c54b84d0520cdcf4fa9c078",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x9067e71d30cf136f767ae4fd1ea0517314ac0982": {
+      "address": "0x9067e71d30cf136f767ae4fd1ea0517314ac0982",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x908c97f6b822e277a62c0dbb347f2ccd536b3659": {
+      "address": "0x908c97f6b822e277a62c0dbb347f2ccd536b3659",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x93ec57b97d3be3c4835bb29d8e77c3b2c001a9d6": {
+      "address": "0x93ec57b97d3be3c4835bb29d8e77c3b2c001a9d6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x9412222d7801906b4179e58e44b8dbf16426bea2": {
+      "address": "0x9412222d7801906b4179e58e44b8dbf16426bea2",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c": {
+      "address": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x98d6768508a36c04d8a60e5e5b24ac3d628f5350": {
+      "address": "0x98d6768508a36c04d8a60e5e5b24ac3d628f5350",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x98e382b96cbe7d132609fba435e607e09bb9860d": {
+      "address": "0x98e382b96cbe7d132609fba435e607e09bb9860d",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0x9912d22ab4f1856fb3571c6c68f2571904ace4b9": {
+      "address": "0x9912d22ab4f1856fb3571c6c68f2571904ace4b9",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c": {
+      "address": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "84949702228733",
+      "nonce_latest": 3,
+      "code_latest": "0x",
+      "first_active_block": 132005597,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        193009353538407,
+        0
+      ],
+      "funding": {
+        "block": 132005597,
+        "timestamp_utc": "2026-11-06T12:04:40Z",
+        "timestamp_cot": "2026-11-06 07:04:40 COT",
+        "miner": "0x8a239732871adc8829ea2f47e94087c5fbad47b6",
+        "tx_count": 75,
+        "method": "normal_tx",
+        "funder": "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142",
+        "funder_tx": "0x9a2aad5e93baea6dbee144b4a9615172a6dd82eddd26007186436a39caa27639",
+        "value_wei": "193009353538407",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0xa1752dd1b128f0d4142be0e64e6a8e0675907332": {
+      "address": "0xa1752dd1b128f0d4142be0e64e6a8e0675907332",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xa1e397bd64189092198d0b4301a4d17550c28dc6": {
+      "address": "0xa1e397bd64189092198d0b4301a4d17550c28dc6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xa31be3a1ac1dde980db8d18d32e7cd9ab557360a": {
+      "address": "0xa31be3a1ac1dde980db8d18d32e7cd9ab557360a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xa32fd912a81683804ec6bbd7ba4b6cad8e0ca3ac": {
+      "address": "0xa32fd912a81683804ec6bbd7ba4b6cad8e0ca3ac",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xa69a2badddef2d6c4f6e6cec75533e0b65a225e0": {
+      "address": "0xa69a2badddef2d6c4f6e6cec75533e0b65a225e0",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xa6d49842d61332e0ad0f5cb63412a66651f92dd7": {
+      "address": "0xa6d49842d61332e0ad0f5cb63412a66651f92dd7",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xaaf9c333c0b1ef0d66119e78fc84393c56d2e0e7": {
+      "address": "0xaaf9c333c0b1ef0d66119e78fc84393c56d2e0e7",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "525000000000",
+      "nonce_latest": 4,
+      "code_latest": "0x",
+      "first_active_block": 129670703,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        13041240000000,
+        2
+      ],
+      "funding": {
+        "block": 129670703,
+        "timestamp_utc": "2026-10-25T08:05:32Z",
+        "timestamp_cot": "2026-10-25 03:05:32 COT",
+        "miner": "0x5cf810ab8c718ac065b45f892a5badab2b2946b9",
+        "tx_count": 116,
+        "method": "normal_tx",
+        "funder": "0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e",
+        "funder_tx": "0x557ca72e76e4618f2e88e65491d174e2037c6f7e7f2d608e684d08934827b9b8",
+        "value_wei": "29663160000000",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0xab7db30d433a39f7b930d2eb001ec3a1e8f89d44": {
+      "address": "0xab7db30d433a39f7b930d2eb001ec3a1e8f89d44",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xab8f7315be48eb2272231e1cf99408ee1de1daa9": {
+      "address": "0xab8f7315be48eb2272231e1cf99408ee1de1daa9",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xabc2c3daffa4c1963299da225c25f2aa7d4ddf62": {
+      "address": "0xabc2c3daffa4c1963299da225c25f2aa7d4ddf62",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6": {
+      "address": "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xafb827e40de7929438e7490354c116b98f3e3de8": {
+      "address": "0xafb827e40de7929438e7490354c116b98f3e3de8",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xb0129b682fa218ab0cb7e7846efb3805ee97ea2b": {
+      "address": "0xb0129b682fa218ab0cb7e7846efb3805ee97ea2b",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xb16989670e568ef9d1b1bb364d3803df41dd0a3e": {
+      "address": "0xb16989670e568ef9d1b1bb364d3803df41dd0a3e",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xb6c06eb1a3f1a1ef155a2b48ea6b4f84e9c128f7": {
+      "address": "0xb6c06eb1a3f1a1ef155a2b48ea6b4f84e9c128f7",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xbbd270b71bc4dfe1a0ed599d7d4df562124d3162": {
+      "address": "0xbbd270b71bc4dfe1a0ed599d7d4df562124d3162",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xc39a62559e81807e0f63c0529da375cfc8fb294c": {
+      "address": "0xc39a62559e81807e0f63c0529da375cfc8fb294c",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "48621462020163",
+      "nonce_latest": 323,
+      "code_latest": "0x",
+      "first_active_block": 129899805,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        1000000000000000,
+        0
+      ],
+      "funding": {
+        "block": 129899805,
+        "timestamp_utc": "2026-10-26T12:45:36Z",
+        "timestamp_cot": "2026-10-26 07:45:36 COT",
+        "miner": "0x460a252b4feefa821d3351731220627d7b7d1f3d",
+        "tx_count": 120,
+        "method": "normal_tx",
+        "funder": "0x4d18632a4e396c2db765670331947398bccf89a1",
+        "funder_tx": "0x16b9ff162d92e744fdecc76c60fd2126f07b938eecca40305049735b9408e4aa",
+        "value_wei": "1000000000000000",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0xc6fb48a57b1433ab0249d8b173d71b451d69c042": {
+      "address": "0xc6fb48a57b1433ab0249d8b173d71b451d69c042",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xc7029814e644631b624199f94231b66bc7959afd": {
+      "address": "0xc7029814e644631b624199f94231b66bc7959afd",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xc8799d53f301c4917a1e6d863057734d9a848e84": {
+      "address": "0xc8799d53f301c4917a1e6d863057734d9a848e84",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xcf06c2f35e7671cbb1fcae42b50a447db189f1da": {
+      "address": "0xcf06c2f35e7671cbb1fcae42b50a447db189f1da",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xcf4cac88df345bf16b550ca02fe4e1d1b27860d3": {
+      "address": "0xcf4cac88df345bf16b550ca02fe4e1d1b27860d3",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xcfa08d418f136cc2a14c791fcf7e37b30d237592": {
+      "address": "0xcfa08d418f136cc2a14c791fcf7e37b30d237592",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xd07c76fa47c99c70917b6db2e9215844f0b9dc64": {
+      "address": "0xd07c76fa47c99c70917b6db2e9215844f0b9dc64",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xd16446a568f46bca1504422062f23767d8fa58d9": {
+      "address": "0xd16446a568f46bca1504422062f23767d8fa58d9",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xd41efde20cafbe8c29b3509087ac5c4364ae5a51": {
+      "address": "0xd41efde20cafbe8c29b3509087ac5c4364ae5a51",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xd6dfe6b54bf3dbc919fde57009452fe6bbb0d997": {
+      "address": "0xd6dfe6b54bf3dbc919fde57009452fe6bbb0d997",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xd9080cca2800bc8b09bfb90104d4c40d2cb1bdcb": {
+      "address": "0xd9080cca2800bc8b09bfb90104d4c40d2cb1bdcb",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xdbb20b0a898de675bbba5a980142a3df16920514": {
+      "address": "0xdbb20b0a898de675bbba5a980142a3df16920514",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xdd39d6532ece062f7a8f8f73fd84589480215bec": {
+      "address": "0xdd39d6532ece062f7a8f8f73fd84589480215bec",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xdf4ff9d2f45f99f11a90b16f277d4b7edddb72a5": {
+      "address": "0xdf4ff9d2f45f99f11a90b16f277d4b7edddb72a5",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xe37df0179ba1a0846e7551743bdc5becab4dd13d": {
+      "address": "0xe37df0179ba1a0846e7551743bdc5becab4dd13d",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xe470b44461cf8028a84369012f9de4aad32bfa9e": {
+      "address": "0xe470b44461cf8028a84369012f9de4aad32bfa9e",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xe8797a6bb4693674d78e933e85cb159a0219d03b": {
+      "address": "0xe8797a6bb4693674d78e933e85cb159a0219d03b",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xeb1a0045d2477f4ae99c07e55d944ad361cfc828": {
+      "address": "0xeb1a0045d2477f4ae99c07e55d944ad361cfc828",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xec5275d5b03bc390fca63d902d0b2d0db2eb5573": {
+      "address": "0xec5275d5b03bc390fca63d902d0b2d0db2eb5573",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf16f0882de08315b438e9f3a2abfb2d2e5d94eca": {
+      "address": "0xf16f0882de08315b438e9f3a2abfb2d2e5d94eca",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "236310450000000",
+      "nonce_latest": 4,
+      "code_latest": "0x",
+      "first_active_block": 109906233,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        3101962934684184,
+        0
+      ],
+      "funding": {
+        "block": 109906233,
+        "timestamp_utc": "2026-07-14T08:18:49Z",
+        "timestamp_cot": "2026-07-14 03:18:49 COT",
+        "miner": "0xccb42a9b8d6c46468900527bc741938e78ab4577",
+        "tx_count": 94,
+        "method": "normal_tx",
+        "funder": "0x8c826f795466e39acbff1bb4eeeb759609377ba1",
+        "funder_tx": "0xcfb8fd1c000b34461351e0cc6fbce5983adbfde623c32ee0548903be6ff4ce93",
+        "value_wei": "3101962934684184",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0xf1a1a92530e999768c19ab90a59af685a2c27a92": {
+      "address": "0xf1a1a92530e999768c19ab90a59af685a2c27a92",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf21abef982bb1ac0308fc60887881ba640323053": {
+      "address": "0xf21abef982bb1ac0308fc60887881ba640323053",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf324fb570e2de404570003051352f7c5d0c8fd98": {
+      "address": "0xf324fb570e2de404570003051352f7c5d0c8fd98",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf36e02a6d81eddae7bceaf6d7c1005099d54f488": {
+      "address": "0xf36e02a6d81eddae7bceaf6d7c1005099d54f488",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf4c0d36fea1f4661d29c7910c9adca30fce7f587": {
+      "address": "0xf4c0d36fea1f4661d29c7910c9adca30fce7f587",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf6044b4f559420b82d78d30adaada1311208ce2c": {
+      "address": "0xf6044b4f559420b82d78d30adaada1311208ce2c",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf78f22bf93358c0aaf34f7b0d55a8ae8e828e76a": {
+      "address": "0xf78f22bf93358c0aaf34f7b0d55a8ae8e828e76a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xf8ab1eefdb3f86ee34a71d765be44e1ffc35300f": {
+      "address": "0xf8ab1eefdb3f86ee34a71d765be44e1ffc35300f",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xfa36ba58ecc3512b5a9c124631171a19c27c4fc6": {
+      "address": "0xfa36ba58ecc3512b5a9c124631171a19c27c4fc6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xfb200657f7266157a45dfcc6c09690726daa24e6": {
+      "address": "0xfb200657f7266157a45dfcc6c09690726daa24e6",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "500000000000000",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "first_active_block": 126835408,
+      "state_at_bstar_minus_1": [
+        false,
+        0,
+        0
+      ],
+      "state_at_bstar": [
+        true,
+        500000000000000,
+        0
+      ],
+      "funding": {
+        "block": 126835408,
+        "timestamp_utc": "2026-10-10T13:25:31Z",
+        "timestamp_cot": "2026-10-10 08:25:31 COT",
+        "miner": "0xbdcc079bbb23c1d9a6f36aa31309676c258abac7",
+        "tx_count": 93,
+        "method": "normal_tx",
+        "funder": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+        "funder_tx": "0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7",
+        "value_wei": "500000000000000",
+        "receipt_status": "0x1"
+      },
+      "funded": true
+    },
+    "0xfc930b2d66d1d0e49e3b6d14df76acdd6ae7b05a": {
+      "address": "0xfc930b2d66d1d0e49e3b6d14df76acdd6ae7b05a",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xfd08fc471cce17b7ecbfaf8b8e3f44257f710c4d": {
+      "address": "0xfd08fc471cce17b7ecbfaf8b8e3f44257f710c4d",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xfdf05af8ddce3621f01713e01721d6e9ad702ea8": {
+      "address": "0xfdf05af8ddce3621f01713e01721d6e9ad702ea8",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    },
+    "0xfebeb3682f672d620e1ce2ffeb2743fde20f4778": {
+      "address": "0xfebeb3682f672d620e1ce2ffeb2743fde20f4778",
+      "as_of_block": 136930778,
+      "balance_wei_latest": "0",
+      "nonce_latest": 0,
+      "code_latest": "0x",
+      "funded": false,
+      "funder": null,
+      "note": "EOA with zero BNB balance and zero nonce at as-of block; never received BNB (any receipt would persist, as sending requires nonce>0)"
+    }
+  },
+  "groups_by_funder": {
+    "0x56c262027e0de4aea31d2489529cb25d23e58a8b": [
+      "0x655681f415a52afab52e07904015ffc228565207"
+    ],
+    "0x7c34e9e21ee28a49ff0b84b61774119e6633359f": [
+      "0x6c1a1dcf255333e98d0a0ea55adac1b6caf0a72a",
+      "0xfb200657f7266157a45dfcc6c09690726daa24e6"
+    ],
+    "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142": [
+      "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c"
+    ],
+    "0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e": [
+      "0xaaf9c333c0b1ef0d66119e78fc84393c56d2e0e7"
+    ],
+    "0x4d18632a4e396c2db765670331947398bccf89a1": [
+      "0xc39a62559e81807e0f63c0529da375cfc8fb294c"
+    ],
+    "0x8c826f795466e39acbff1bb4eeeb759609377ba1": [
+      "0xf16f0882de08315b438e9f3a2abfb2d2e5d94eca"
+    ]
+  },
+  "token_only": [
+    "0x0098e0a060eb73c11d981de17c97dc5b1f07d735",
+    "0x078293f144c61d1e02b49d4cd3f33c283eb7dc73",
+    "0x0a66a9def221efc698b6bbeca82cae6729a8aba8",
+    "0x12735653b27f08563ac8866d043d23433a93f5d0",
+    "0x12f40442b20ad476992ea871e556cb9dce032937",
+    "0x1becfb9e7cfc39667f8608909f3013c4bdbbfc92",
+    "0x1d4c28113002718859d9e808d81ccd3b7763e9b8",
+    "0x1ecf3736eb1a7a2f71980cc520da592bf0124a16",
+    "0x24a29c98a5a18058b8989cea7f942c586dceeea6",
+    "0x26d6bd4cd5c7a6e34f0c4b186a3dae6690f567aa",
+    "0x2d92a52e1a4f2427c305acec194580074f5c76cc",
+    "0x2f2e1f54109b2525137eeda4a892600ee956d42a",
+    "0x32cf8fffd9ada47abd09a7b2269dd4835ee994f7",
+    "0x3524b19f3728e9106dc44941c4d2fad7cd90bd01",
+    "0x3806cd592a508d1992ed007c2f53de251c2e7452",
+    "0x3b42e719019a6feeac633956e074de62dd56abab",
+    "0x3b700d385f501c9e4c66927016a0f7684fce7c61",
+    "0x3d32270e076c998c1bd4c57b5c4798c5c270b22e",
+    "0x3d650013f46dd2d96b5afefe4acab7a7f2727561",
+    "0x3d98800c64c345950e1eaaa076d88c12d1bf5f37",
+    "0x405f0dbd296b580dd2798bd3597da61407bbda36",
+    "0x4a6419ee9666acaa6755fc0aebb27f48743c1e1e",
+    "0x5033036702cceee23b79022e938a41e0452f908a",
+    "0x5047384cdb02d1117abece1f7a01d2b0e39c793f",
+    "0x522d50cfba3171bbd9207f1a86e4b29e43edc03b",
+    "0x5b4ca59741de12dc212982b342392a063492a021",
+    "0x5c7a79549e4413a52b1787b5c7e10368720d2358",
+    "0x5cbffa2c42b027fc455e4ee5bc79a37910471404",
+    "0x613c7375b11026626e5748d506b87c812adc1f22",
+    "0x6194e3ee19af3d68d08061f91d37e0fa00c49642",
+    "0x6523acd890ec5853db6d9eb731d7892666dbd27e",
+    "0x6d08014ea1ce23003851eb91d8841b66629fdb1d",
+    "0x702c71dcf35aebf2b4f6256a7a5e3e4e222a9e4a",
+    "0x71286ec8ecb2c08ba5fc1120b27e97b517bdb058",
+    "0x7373e88368378052eb5a449d2ebc95ad7e5f2bef",
+    "0x7547c70a3670112b4d298c6810639ccef4f7d22c",
+    "0x759a0efcf6effac36e8df158d7466b1421e838b6",
+    "0x78b732d473a723db37f4c72713d5b98a345e77c1",
+    "0x7c7da4ec9bab1fcee5006f92d39d72b1c0ac93db",
+    "0x8532ff85f7d16a869945d8abb52893d73d2118ef",
+    "0x8785fa9111aa458117f766831fae5bdcaa6ae427",
+    "0x89cd8c588b7f899f0d42cbb2e4d4d0480fb2526b",
+    "0x8b8543a9566b7c75e5484ce4385d76879eda2068",
+    "0x8cc9bd34b5ee8e828c54b84d0520cdcf4fa9c078",
+    "0x9067e71d30cf136f767ae4fd1ea0517314ac0982",
+    "0x908c97f6b822e277a62c0dbb347f2ccd536b3659",
+    "0x93ec57b97d3be3c4835bb29d8e77c3b2c001a9d6",
+    "0x9412222d7801906b4179e58e44b8dbf16426bea2",
+    "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+    "0x98d6768508a36c04d8a60e5e5b24ac3d628f5350",
+    "0x98e382b96cbe7d132609fba435e607e09bb9860d",
+    "0x9912d22ab4f1856fb3571c6c68f2571904ace4b9",
+    "0xa1752dd1b128f0d4142be0e64e6a8e0675907332",
+    "0xa1e397bd64189092198d0b4301a4d17550c28dc6",
+    "0xa31be3a1ac1dde980db8d18d32e7cd9ab557360a",
+    "0xa32fd912a81683804ec6bbd7ba4b6cad8e0ca3ac",
+    "0xa69a2badddef2d6c4f6e6cec75533e0b65a225e0",
+    "0xa6d49842d61332e0ad0f5cb63412a66651f92dd7",
+    "0xab7db30d433a39f7b930d2eb001ec3a1e8f89d44",
+    "0xab8f7315be48eb2272231e1cf99408ee1de1daa9",
+    "0xabc2c3daffa4c1963299da225c25f2aa7d4ddf62",
+    "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6",
+    "0xafb827e40de7929438e7490354c116b98f3e3de8",
+    "0xb0129b682fa218ab0cb7e7846efb3805ee97ea2b",
+    "0xb16989670e568ef9d1b1bb364d3803df41dd0a3e",
+    "0xb6c06eb1a3f1a1ef155a2b48ea6b4f84e9c128f7",
+    "0xbbd270b71bc4dfe1a0ed599d7d4df562124d3162",
+    "0xc6fb48a57b1433ab0249d8b173d71b451d69c042",
+    "0xc7029814e644631b624199f94231b66bc7959afd",
+    "0xc8799d53f301c4917a1e6d863057734d9a848e84",
+    "0xcf06c2f35e7671cbb1fcae42b50a447db189f1da",
+    "0xcf4cac88df345bf16b550ca02fe4e1d1b27860d3",
+    "0xcfa08d418f136cc2a14c791fcf7e37b30d237592",
+    "0xd07c76fa47c99c70917b6db2e9215844f0b9dc64",
+    "0xd16446a568f46bca1504422062f23767d8fa58d9",
+    "0xd41efde20cafbe8c29b3509087ac5c4364ae5a51",
+    "0xd6dfe6b54bf3dbc919fde57009452fe6bbb0d997",
+    "0xd9080cca2800bc8b09bfb90104d4c40d2cb1bdcb",
+    "0xdbb20b0a898de675bbba5a980142a3df16920514",
+    "0xdd39d6532ece062f7a8f8f73fd84589480215bec",
+    "0xdf4ff9d2f45f99f11a90b16f277d4b7edddb72a5",
+    "0xe37df0179ba1a0846e7551743bdc5becab4dd13d",
+    "0xe470b44461cf8028a84369012f9de4aad32bfa9e",
+    "0xe8797a6bb4693674d78e933e85cb159a0219d03b",
+    "0xeb1a0045d2477f4ae99c07e55d944ad361cfc828",
+    "0xec5275d5b03bc390fca63d902d0b2d0db2eb5573",
+    "0xf1a1a92530e999768c19ab90a59af685a2c27a92",
+    "0xf21abef982bb1ac0308fc60887881ba640323053",
+    "0xf324fb570e2de404570003051352f7c5d0c8fd98",
+    "0xf36e02a6d81eddae7bceaf6d7c1005099d54f488",
+    "0xf4c0d36fea1f4661d29c7910c9adca30fce7f587",
+    "0xf6044b4f559420b82d78d30adaada1311208ce2c",
+    "0xf78f22bf93358c0aaf34f7b0d55a8ae8e828e76a",
+    "0xf8ab1eefdb3f86ee34a71d765be44e1ffc35300f",
+    "0xfa36ba58ecc3512b5a9c124631171a19c27c4fc6",
+    "0xfc930b2d66d1d0e49e3b6d14df76acdd6ae7b05a",
+    "0xfd08fc471cce17b7ecbfaf8b8e3f44257f710c4d",
+    "0xfdf05af8ddce3621f01713e01721d6e9ad702ea8",
+    "0xfebeb3682f672d620e1ce2ffeb2743fde20f4778"
+  ],
+  "distinct_operators_implied": 105
+}
