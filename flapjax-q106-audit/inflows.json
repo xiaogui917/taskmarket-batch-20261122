@@ -1,0 +1,21 @@
+{
+  "window_blocks": [
+    135595079,
+    135786969
+  ],
+  "method": "balance binary search on balanceOf(treasury) locating every balance-jump block in (135629113,135702456], then Transfer-log extraction from that block's receipts; segment balance reads confine all inflow to that interval",
+  "balance_at_135629113_raw": "819990089903300425636543251",
+  "balance_at_135702456_raw": "823163921462627737572929488",
+  "inflows": [
+    {
+      "block": 135665759,
+      "tx": "0x038cddb05547542a2327255e8c49e419792560f71144eae79d75f125de8b7f6e",
+      "from": "0x0729e2a4716d9f7dd17858d5d504426d228697f7",
+      "to": "0x7C34E9e21eE28A49Ff0b84B61774119E6633359f",
+      "value_raw": "3173831559327311936386237",
+      "amount_flapjax": "3173831.559327311936386237",
+      "timestamp_utc": 1795614620
+    }
+  ],
+  "total_raw": "3173831559327311936386237"
+}
